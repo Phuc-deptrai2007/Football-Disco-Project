@@ -1,0 +1,20 @@
+{
+    "name": "Core.Tests",
+    "rootNamespace": "",
+    "references": [
+        "GUID:50416ad8d044c4d43a27c8fcbf631360"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

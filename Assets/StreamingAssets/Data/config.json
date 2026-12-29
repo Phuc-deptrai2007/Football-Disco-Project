@@ -1,0 +1,17 @@
+{
+  "defaultSeed": 202604090,
+  "fixedTimeStep": 0.0166667,
+  "matchDurationSeconds": 180.0,
+  "defaultArena": "Classic",
+  "defaultMode": "Campaign",
+  "defaultControlScheme": "Hybrid",
+  "defaultSolver": "RK4",
+  "defaultPlanner": "PotentialField",
+  "teamSize": 3,
+  "dataFolder": "Data",
+  "presetsFolder": "Presets",
+  "exportFolder": "Exports",
+  "lanDefaultPort": 7777,
+  "lanDiscoveryPort": 7778,
+  "benchmarkSizesN": [4, 16, 64, 256]
+}

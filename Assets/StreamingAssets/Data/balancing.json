@@ -1,0 +1,80 @@
+{
+  "tuning": {
+    "arenaHalfWidth": 8.1,
+    "arenaHalfHeight": 4.65,
+    "goalDepth": 0.70,
+    "discBallRestitution": 0.16,
+    "discDiscRestitution": 0.75,
+    "magnusCoefficient": 0.30,
+    "spinDecayRate": 1.20,
+    "playerReferenceSpeed": 4.40,
+    "chaserSpeed": 3.60,
+    "supportSpeed": 2.75,
+    "sweeperSpeed": 2.55,
+    "botBaseRamSpeed": 8.60,
+    "botShootRange": 5.40,
+    "minCollisionSfxSpeed": 1.25,
+    "maxBallSpeed": 10.50,
+    "minHumanKickSpeed": 7.80,
+    "maxHumanKickSpeed": 9.60,
+    "humanKickReachBuffer": 0.34,
+    "skillActivationRange": 1.35,
+    "maxPhysicsSubStep": 0.01
+  },
+  "skills": [
+    {
+      "id": "AccelerationBurst",
+      "staminaCost": 30.0,
+      "cooldown": 4.0,
+      "powerMultiplier": 1.15,
+      "buffDuration": 2.2,
+      "speedMultiplier": 1.48,
+      "shieldBonus": 0.0,
+      "massBonus": 0.0,
+      "spinBonus": 0.0,
+      "dashImpulse": 1.65
+    },
+    {
+      "id": "Screamer",
+      "staminaCost": 40.0,
+      "cooldown": 5.0,
+      "powerMultiplier": 1.65,
+      "buffDuration": 1.1,
+      "speedMultiplier": 1.05,
+      "shieldBonus": 0.0,
+      "massBonus": 0.45,
+      "spinBonus": 0.0,
+      "dashImpulse": 0.0
+    },
+    {
+      "id": "PhenomenalPass",
+      "staminaCost": 25.0,
+      "cooldown": 3.5,
+      "powerMultiplier": 1.32,
+      "buffDuration": 1.8,
+      "speedMultiplier": 1.14,
+      "shieldBonus": 0.0,
+      "massBonus": 0.0,
+      "spinBonus": 4.8,
+      "dashImpulse": 0.0
+    },
+    {
+      "id": "MagneticShield",
+      "staminaCost": 35.0,
+      "cooldown": 6.0,
+      "powerMultiplier": 1.10,
+      "buffDuration": 2.8,
+      "speedMultiplier": 1.06,
+      "shieldBonus": 0.22,
+      "massBonus": 0.80,
+      "spinBonus": 0.0,
+      "dashImpulse": 0.0
+    }
+  ],
+  "aiRoles": [
+    { "role": "Goalkeeper", "moveSpeed": 2.55, "reactionTime": 0.12, "aggression": 0.22, "kickPower": 8.4 },
+    { "role": "Interceptor", "moveSpeed": 3.60, "reactionTime": 0.14, "aggression": 0.62, "kickPower": 8.6 },
+    { "role": "Playmaker", "moveSpeed": 3.60, "reactionTime": 0.12, "aggression": 0.68, "kickPower": 8.8 },
+    { "role": "Striker", "moveSpeed": 3.60, "reactionTime": 0.11, "aggression": 0.85, "kickPower": 9.2 }
+  ]
+}

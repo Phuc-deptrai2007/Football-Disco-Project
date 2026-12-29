@@ -1,0 +1,72 @@
+{
+  "arenas": [
+    {
+      "id": "Classic",
+      "displayName": "Sân Cỏ Tự Nhiên (Classic Grass)",
+      "friction": 0.95,
+      "wallBounciness": 0.72,
+      "goalWidth": 2.4,
+      "hasMovingGoal": false,
+      "goalAmplitude": 0.0,
+      "goalFrequency": 0.0,
+      "obstacles": []
+    },
+    {
+      "id": "Ice",
+      "displayName": "Sân Mùa Đông Băng Giá (Winter Ice)",
+      "friction": 0.58,
+      "wallBounciness": 0.78,
+      "goalWidth": 2.4,
+      "hasMovingGoal": false,
+      "goalAmplitude": 0.0,
+      "goalFrequency": 0.0,
+      "obstacles": [
+        { "type": "IcePatch", "x": -2.4, "y": 1.85, "radius": 1.35, "power": 0.32 },
+        { "type": "IcePatch", "x": 2.4, "y": -1.85, "radius": 1.35, "power": 0.32 }
+      ]
+    },
+    {
+      "id": "NeonDisco",
+      "displayName": "Sân Futsal Tường Bật (Indoor Rebound)",
+      "friction": 0.92,
+      "wallBounciness": 0.88,
+      "goalWidth": 2.4,
+      "hasMovingGoal": false,
+      "goalAmplitude": 0.0,
+      "goalFrequency": 0.0,
+      "obstacles": [
+        { "type": "PinballBumper", "x": 0.0, "y": 2.55, "radius": 0.36, "power": 1.25 },
+        { "type": "PinballBumper", "x": 0.0, "y": -2.55, "radius": 0.36, "power": 1.25 }
+      ]
+    },
+    {
+      "id": "Street",
+      "displayName": "Sân Đường Phố Cột Chắn (Street Bollards)",
+      "friction": 1.18,
+      "wallBounciness": 0.76,
+      "goalWidth": 2.2,
+      "hasMovingGoal": false,
+      "goalAmplitude": 0.0,
+      "goalFrequency": 0.0,
+      "obstacles": [
+        { "type": "PinballBumper", "x": -3.1, "y": 2.2, "radius": 0.32, "power": 1.15 },
+        { "type": "PinballBumper", "x": -3.1, "y": -2.2, "radius": 0.32, "power": 1.15 },
+        { "type": "PinballBumper", "x": 3.1, "y": 2.2, "radius": 0.32, "power": 1.15 },
+        { "type": "PinballBumper", "x": 3.1, "y": -2.2, "radius": 0.32, "power": 1.15 }
+      ]
+    },
+    {
+      "id": "NarrowTurbo",
+      "displayName": "Sân Hoàng Kim Gôn Trượt (Moving Goals)",
+      "friction": 0.86,
+      "wallBounciness": 0.80,
+      "goalWidth": 2.1,
+      "hasMovingGoal": true,
+      "goalAmplitude": 1.05,
+      "goalFrequency": 1.55,
+      "obstacles": [
+        { "type": "IcePatch", "x": 0.0, "y": 0.0, "radius": 1.30, "power": 0.42 }
+      ]
+    }
+  ]
+}
